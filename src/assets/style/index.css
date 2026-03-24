@@ -1,0 +1,38 @@
+:root{
+    --primary-color: hsl(220, 13%, 18%);
+    --secondary-color: #3e585f;
+    --text-color: #fff;
+
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.card{
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 490px;;
+}
+.btn{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #20232a;
+}
+    
